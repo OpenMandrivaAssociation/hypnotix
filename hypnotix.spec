@@ -1,5 +1,5 @@
 Name:		hypnotix
-Version:	5.12
+Version:	5.13
 Release:	1
 Summary:	IPTV Player
 License:        GPL-3+
